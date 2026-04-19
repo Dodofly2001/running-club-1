@@ -80,21 +80,20 @@ const Hero = () => {
 
   return (
     <section className="relative min-h-screen flex items-end justify-start overflow-hidden pt-20 scanlines">
-      <canvas ref={canvasRef} id="particle-canvas" className="absolute inset-0 z-[1] pointer-events-none"></canvas>
+      <canvas ref={canvasRef} id="particle-canvas"></canvas>
       <div className="noise"></div>
       <div className="absolute inset-0 z-0">
-        <img
-          src="https://i.pinimg.com/1200x/25/1d/b0/251db0bbc94efa12667516675c668c3a.jpg"
-          className="w-full h-full object-cover grayscale brightness-[0.45]"
-          alt="Hero background"
-        />
+        <img src="https://i.pinimg.com/1200x/25/1d/b0/251db0bbc94efa12667516675c668c3a.jpg"
+             className="w-full h-full object-cover"
+             style={{ filter: 'grayscale(1) brightness(0.45)' }}
+             alt="Hero" />
         <div className="glass-hero absolute inset-0 z-10"></div>
       </div>
 
       <div className="relative z-20 px-8 pb-24 md:pb-36 w-full max-w-[1440px] mx-auto">
         <div className="flex items-center gap-4 mb-8 reveal">
           <span className="pulse-dot"></span>
-          <span className="font-mono text-[10px] tracking-[0.35em] text-zinc-500 uppercase">SYS_STATUS: ONLINE // RUNNERS: 1,247 ACTIVE</span>
+          <span className="mono text-[10px] tracking-[0.35em] text-zinc-500 uppercase">SYS_STATUS: ONLINE // RUNNERS: 1,247 ACTIVE</span>
         </div>
 
         <h1 className="font-headline font-bold text-5xl md:text-[7rem] tracking-tight leading-[0.88] uppercase mb-8 reveal delay-1">
@@ -109,16 +108,16 @@ const Hero = () => {
           <div className="flex flex-col items-start md:items-end gap-6">
             <button className="cta-btn">START PROTOCOL</button>
             <div className="flex gap-4 items-center">
-              <span className="font-mono text-[10px] tracking-[0.3em] text-zinc-600">LAT: 35.6895° N</span>
-              <div className="w-10 h-px bg-white/10"></div>
-              <span className="font-mono text-[10px] tracking-[0.3em] text-zinc-600">LON: 139.6917° E</span>
+              <span className="mono text-[10px] tracking-[0.3em] text-zinc-600">LAT: 35.6895° N</span>
+              <div style={{ width: '40px', height: '1px', background: 'rgba(255,255,255,0.1)' }}></div>
+              <span className="mono text-[10px] tracking-[0.3em] text-zinc-600">LON: 139.6917° E</span>
             </div>
           </div>
         </div>
 
         <div className="absolute bottom-10 right-8 flex flex-col items-center gap-2 reveal delay-4">
-          <span className="font-mono text-[9px] tracking-[0.3em] text-zinc-600 uppercase [writing-mode:vertical-rl]">SCROLL</span>
-          <div className="w-px h-[60px] bg-gradient-to-b from-accent/50 to-transparent"></div>
+          <span className="mono text-[9px] tracking-[0.3em] text-zinc-600 uppercase" style={{ writingMode: 'vertical-rl' }}>SCROLL</span>
+          <div style={{ width: '1px', height: '60px', background: 'linear-gradient(to bottom,rgba(204,255,0,0.5),transparent)' }}></div>
         </div>
       </div>
     </section>

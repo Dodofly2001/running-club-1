@@ -22,9 +22,9 @@ const Navbar = () => {
       }}
     >
       <div className="flex justify-between items-center px-8 h-20 w-full max-w-[1440px] mx-auto">
-        <div className="font-headline text-2xl font-bold tracking-[0.22em] text-accent">BNWRC</div>
+        <div className="font-headline text-2xl font-bold tracking-[0.22em]" style={{ color: 'var(--accent)' }}>BNWRC</div>
         <nav className="hidden md:flex items-center gap-10">
-          <a className="nav-link text-accent border-b-2 border-accent pb-1" href="#">TRAINING</a>
+          <a className="nav-link" style={{ color: 'var(--accent)', borderBottom: '2px solid var(--accent)', paddingBottom: '4px' }} href="#">TRAINING</a>
           <a className="nav-link text-zinc-400 hover:text-white" href="#">SQUADS</a>
           <a className="nav-link text-zinc-400 hover:text-white" href="#">STATS</a>
           <a className="nav-link text-zinc-400 hover:text-white" href="#">PROTOCOL</a>
@@ -32,10 +32,10 @@ const Navbar = () => {
         <div className="flex items-center gap-5">
           <div className="hidden lg:flex items-center gap-2">
             <span className="pulse-dot"></span>
-            <span className="font-mono text-[10px] tracking-widest text-accent">LIVE SESSION</span>
+            <span className="mono text-[10px] tracking-widest" style={{ color: 'var(--accent)' }}>LIVE SESSION</span>
           </div>
-          <button className="cta-btn hidden lg:block !py-2.5 !px-5.5 !text-[0.65rem]">JOIN CLUB</button>
-          <span className="material-symbols-outlined text-accent cursor-none">menu</span>
+          <button className="cta-btn hidden lg:block" style={{ padding: '0.6rem 1.4rem', fontSize: '0.65rem' }}>JOIN CLUB</button>
+          <span className="material-symbols-outlined text-white cursor-none" style={{ color: 'var(--accent)' }}>menu</span>
         </div>
       </div>
     </header>
